@@ -486,7 +486,8 @@ details[open] > summary .plus::after{transform:rotate(0)}
 
 .project-card{padding:clamp(26px,3vw,36px);display:flex;flex-direction:column;gap:16px;color:var(--text-2)}
 .project-title-sm{font-size:1.5rem;font-weight:500;letter-spacing:-.025em;color:var(--text)}
-.project-card .text-link{margin-top:auto}
+.project-card .card-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px 24px}
+.project-card .card-links .text-link{margin-top:0}
 .project-cta{
   padding:clamp(26px,3vw,36px);display:flex;flex-direction:column;gap:10px;justify-content:flex-end;min-height:200px;
   border-style:dashed;border-color:var(--line-2);background:transparent;
