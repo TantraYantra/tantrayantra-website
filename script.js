@@ -62,7 +62,7 @@
   }
 
   /* ---------- scrollspy ---------- */
-  const spyMap = { top: 'top', about: 'about', services: 'services', ai: 'services', work: 'work', technology: 'work', faq: null, contact: 'contact' };
+  const spyMap = { top: 'top', about: 'about', services: 'services', ai: 'services', work: 'work', faq: null, contact: 'contact' };
   const spySections = Object.keys(spyMap).map((id) => document.getElementById(id)).filter(Boolean);
   const navLinks = $$('.nav-link[data-spy]');
   let activeSpy;

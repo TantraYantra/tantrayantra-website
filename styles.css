@@ -451,7 +451,7 @@ p{text-wrap:pretty}
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
 }
 .spec-head{display:flex;align-items:center;gap:16px;padding:20px 22px;border-bottom:1px solid var(--line)}
-.spec-head img{width:56px;height:56px;border-radius:14px;background:#091426;padding:6px}
+.spec-head img{width:64px;height:64px;flex:none;object-fit:contain;border-radius:16px;background:#091426;padding:8px;border:1px solid var(--line-2)}
 .spec-head strong{display:block;font-size:1.1rem;color:var(--text)}
 .spec-kicker{display:block;margin-bottom:2px}
 .spec-list{padding:8px 22px 14px}
@@ -500,18 +500,6 @@ details[open] > summary .plus::after{transform:rotate(0)}
   border:1px solid var(--line-2);display:grid;place-items:center;transition:transform var(--t) var(--ease),background-color var(--t),color var(--t);
 }
 .project-cta:hover .cta-arrow{transform:rotate(-45deg);background:var(--text);color:var(--bg)}
-
-/* ---------- technology ---------- */
-.tech-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
-.tech-group{padding:clamp(24px,2.6vw,32px);display:flex;flex-direction:column;gap:22px}
-.tech-group+.tech-group{border-left:1px solid var(--line)}
-.tech-head{display:flex;flex-direction:column;gap:16px}
-.tech-icon{width:26px;height:26px;fill:none;stroke:var(--accent);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
-.tech-group:nth-child(even) .tech-icon{stroke:var(--accent-2)}
-.tech-head h3{font-size:1.05rem}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips li{font-size:.86rem;padding:6px 11px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line);color:var(--text);transition:border-color var(--t),background-color var(--t)}
-.chips li:hover{border-color:var(--line-3);background:rgba(255,255,255,.06)}
 
 /* ---------- faq ---------- */
 .faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
@@ -620,9 +608,6 @@ details[open] > summary .plus::after{transform:rotate(0)}
   .svc,.svc:nth-child(n+4){grid-column:auto}
   .svc:last-child{grid-column:1 / -1}
   .ai-grid{grid-template-columns:minmax(0,1fr)}
-  .tech-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .tech-group:nth-child(3){border-left:0}
-  .tech-group:nth-child(n+3){border-top:1px solid var(--line)}
 }
 
 @media (max-width:960px){
@@ -689,8 +674,6 @@ details[open] > summary .plus::after{transform:rotate(0)}
   .projects{grid-template-columns:minmax(0,1fr)}
   .project-cta{min-height:200px}
   .spec-list div{grid-template-columns:96px 1fr}
-  .tech-grid{grid-template-columns:minmax(0,1fr)}
-  .tech-group+.tech-group{border-left:0;border-top:1px solid var(--line)}
   .field-row{grid-template-columns:minmax(0,1fr)}
   .footer-cols{grid-template-columns:1fr 1fr}
   .footer-bottom{flex-direction:column;align-items:flex-start}
