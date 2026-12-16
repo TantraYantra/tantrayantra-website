@@ -1,0 +1,14 @@
+{
+  "name": "TantraYantra",
+  "short_name": "TantraYantra",
+  "description": "Independent technology studio building websites, applications, AI solutions and automation.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#07080b",
+  "theme_color": "#07080b",
+  "icons": [
+    { "src": "assets/emblem-96.png", "sizes": "96x96", "type": "image/png" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
