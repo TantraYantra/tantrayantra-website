@@ -97,10 +97,12 @@
         if (entry.isIntersecting) { entry.target.classList.add('is-in'); io.unobserve(entry.target); }
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    reveals.forEach((el) => {
+    // Read all positions first, then write: avoids forced layout inside the loop.
+    const vh = window.innerHeight;
+    const inView = reveals.map((el) => { const r = el.getBoundingClientRect(); return r.top < vh && r.bottom > 0; });
+    reveals.forEach((el, i) => {
       // Anything already on screen shows immediately; the rest waits for the observer.
-      const r = el.getBoundingClientRect();
-      if (r.top < window.innerHeight && r.bottom > 0) el.classList.add('is-in');
+      if (inView[i]) el.classList.add('is-in');
       else io.observe(el);
     });
     // Safety net: never leave content hidden if the observer never reports.
@@ -118,8 +120,8 @@
   let words = [];
   if (quote) {
     const text = quote.textContent.trim();
-    quote.setAttribute('aria-label', text);
-    quote.innerHTML = text.split(/\s+/).map((w) => `<span class="w" aria-hidden="true">${w}</span>`).join(' ');
+    // Word spans stay readable to assistive tech; only their colour changes on scroll.
+    quote.innerHTML = text.split(/\s+/).map((w) => `<span class="w">${w}</span>`).join(' ');
     words = $$('.w', quote);
   }
   function updateQuote() {
@@ -257,8 +259,18 @@
       ].join('\n');
       const subject = `Project enquiry: ${type} — ${name}`;
       lastMessage = `To: ${CONTACT_EMAIL}\nSubject: ${subject}\n\n${body}`;
-      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const url = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      // Many mail clients truncate very long mailto: links. Past this size, don't open
+      // the mail app; the visitor copies the message instead of sending a cut-off email.
+      const MAX_MAILTO = 1900;
       status.hidden = false;
+      const intro = status.querySelector('p');
+      if (url.length <= MAX_MAILTO) {
+        window.location.href = url;
+        intro.innerHTML = 'Your email app should now be open with the message ready. If nothing opened, copy the message and send it to <b>tantrayantra.official@gmail.com</b>.';
+      } else {
+        intro.innerHTML = 'Your message is too long to open in an email app reliably. Copy it below and send it to <b>tantrayantra.official@gmail.com</b>.';
+      }
     });
 
     copyMsgBtn?.addEventListener('click', () => copyText(lastMessage).then(flash(copyMsgBtn, copyMsgBtn, 'Copied to clipboard')));
