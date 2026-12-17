@@ -176,7 +176,8 @@ p{text-wrap:pretty}
 .btn-sm{--bh:40px;padding:0 16px;font-size:.88rem}
 .btn-block{width:100%}
 
-.text-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--text)}
+.text-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;color:var(--text)}
+.nav-cta{min-height:44px}
 .text-link .i-arrow{transition:transform var(--t) var(--ease)}
 .text-link:hover{color:var(--accent)}
 .text-link:hover .i-arrow{transform:translateX(3px)}
@@ -589,7 +590,7 @@ details[open] > summary .plus::after{transform:rotate(0)}
 .footer-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .footer-h{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-bottom:16px}
 .footer-cols ul{display:grid;gap:10px}
-.footer-cols a{color:var(--text-2);font-size:.94rem;transition:color var(--t)}
+.footer-cols a{display:inline-flex;align-items:center;min-height:36px;color:var(--text-2);font-size:.94rem;transition:color var(--t)}
 .footer-cols a:hover{color:var(--text)}
 .footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;border-top:1px solid var(--line);color:var(--text-3);font-size:.86rem}
 .to-top{display:inline-flex;align-items:center;gap:8px;color:var(--text-2)}
