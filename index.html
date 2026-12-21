@@ -33,7 +33,7 @@
 <link rel="manifest" href="site.webmanifest">
 
 <link rel="preload" href="assets/fonts/instrument-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=10">
 <script>document.documentElement.classList.replace('no-js','js')</script>
 
 <script type="application/ld+json">
@@ -94,7 +94,7 @@
         { "@type": "Question", "name": "Do you use AI in your work?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We use modern AI tools to speed up development, code review, UI exploration and video editing. Engineering decisions and quality checks stay with our team." } },
         { "@type": "Question", "name": "What is DrishtiX?", "acceptedAnswer": { "@type": "Answer", "text": "DrishtiX is a free, open-source photo library for Windows 11 with on-device face detection and recognition. It indexes photos already on your PC and never uploads them." } },
         { "@type": "Question", "name": "Is DrishtiX free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. DrishtiX is free and open source under the MIT licence. You can download the Windows installer or read the source code on GitHub." } },
-        { "@type": "Question", "name": "Does DrishtiX collect my data?", "acceptedAnswer": { "@type": "Answer", "text": "No. DrishtiX runs on your device with no account and no telemetry. It only connects to the internet once, during setup, to download its AI models." } },
+        { "@type": "Question", "name": "Does DrishtiX collect my data?", "acceptedAnswer": { "@type": "Answer", "text": "No. DrishtiX indexes photos on your own PC and does not upload them. It has no telemetry. Its only network use is downloading its AI models, during setup or first use." } },
         { "@type": "Question", "name": "Where is TantraYantra based?", "acceptedAnswer": { "@type": "Answer", "text": "TantraYantra is based in India and welcomes enquiries from anywhere." } }
       ]
     }
@@ -322,7 +322,7 @@
           <li class="pillar reveal">
             <span class="pillar-n mono">02</span>
             <h3>Engineering discipline</h3>
-            <p>Clear architecture and tested code. DrishtiX ships with automated tests and checksummed installers.</p>
+            <p>We test our work and document how it is built. DrishtiX ships with automated test scripts and SHA-256 checksums for its installers.</p>
           </li>
           <li class="pillar reveal">
             <span class="pillar-n mono">03</span>
@@ -332,7 +332,7 @@
           <li class="pillar reveal">
             <span class="pillar-n mono">04</span>
             <h3>Built to last</h3>
-            <p>Software should keep working after launch day. We document what we build and design it so it can be maintained and extended.</p>
+            <p>We aim to document what we build, so it can be maintained and extended after launch.</p>
           </li>
         </ol>
       </div>
@@ -360,7 +360,7 @@
             <span class="svc-n mono">01</span>
           </div>
           <h3>Website Development</h3>
-          <p>Fast, clear websites that explain what you do and make it easy to get in touch.</p>
+          <p>Clear, responsive websites that explain what you do and make it easy to get in touch.</p>
           <ul class="tags"><li>Business websites</li><li>Portfolio websites</li><li>Landing pages</li><li>Responsive websites</li></ul>
         </article>
 
@@ -501,7 +501,7 @@
               <li>Face grouping with named people and match review</li>
               <li>Smart search across people, dates, folders and media type</li>
               <li>Albums, favourites and a reversible trash — originals are never moved</li>
-              <li>Runs offline on the CPU; no account, no cloud, no telemetry</li>
+              <li>Runs offline on the CPU after setup; no cloud sync, no telemetry</li>
             </ul>
             <ul class="tags tags-stack" aria-label="Project stack">
               <li>Python 3.11</li><li>Tkinter</li><li>ONNX Runtime</li><li>OpenCV</li><li>UniFace</li><li>SQLite</li><li>PyInstaller</li><li>Inno Setup</li>
@@ -599,7 +599,7 @@
         </details>
         <details class="faq-item">
           <summary>Does DrishtiX collect my data?<span class="plus" aria-hidden="true"></span></summary>
-          <div class="faq-body"><p>No. DrishtiX runs on your device with no account and no telemetry. It only connects to the internet once, during setup, to download its AI models.</p></div>
+          <div class="faq-body"><p>No. DrishtiX indexes photos on your own PC and does not upload them. It has no telemetry. Its only network use is downloading its AI models, during setup or first use.</p></div>
         </details>
         <details class="faq-item">
           <summary>Do you use AI in your work?<span class="plus" aria-hidden="true"></span></summary>
