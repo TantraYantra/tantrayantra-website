@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tantrayantra.github.io/tantrayantra-website/sitemap.xml
+Sitemap: https://tantrayantra.vercel.app/sitemap.xml
