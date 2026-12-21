@@ -751,3 +751,6 @@ details[open] > summary .plus::after{transform:rotate(0)}
 .legal-nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--text-2);transition:color var(--t)}
 .legal-nav a:hover{color:var(--text)}
 @media (max-width:600px){.legal-draft{padding:16px 18px}.legal-body h2{margin-top:36px}}
+
+/* Touch targets: give small inline mail, external and back-to-top links a comfortable hit area. */
+a[href^="mailto:"],a[target="_blank"],.to-top{padding-block:4px}
