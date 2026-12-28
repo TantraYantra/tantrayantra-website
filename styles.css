@@ -754,3 +754,7 @@ details[open] > summary .plus::after{transform:rotate(0)}
 
 /* Touch targets: give small inline mail, external and back-to-top links a comfortable hit area. */
 a[href^="mailto:"],a[target="_blank"],.to-top{padding-block:4px}
+
+.shots{display:grid;gap:10px;margin-top:16px}
+.shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line-2);background:#091426}
+.shots figcaption{padding:0 2px}
