@@ -95,7 +95,7 @@
         { "@type": "Question", "name": "Do you use AI in your work?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We use modern AI tools to speed up development, code review, UI exploration and video editing. Engineering decisions and quality checks stay with our team." } },
         { "@type": "Question", "name": "What is DrishtiX?", "acceptedAnswer": { "@type": "Answer", "text": "DrishtiX is a free, open-source photo library for Windows 11 with on-device face detection and recognition. It indexes photos already on your PC and never uploads them." } },
         { "@type": "Question", "name": "Is DrishtiX free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. DrishtiX is free and open source under the MIT licence. You can download the Windows installer or read the source code on GitHub." } },
-        { "@type": "Question", "name": "Does DrishtiX collect my data?", "acceptedAnswer": { "@type": "Answer", "text": "No. DrishtiX indexes photos on your own PC and does not upload them. It has no telemetry. Its only network use is downloading its AI models, during setup or first use." } },
+        { "@type": "Question", "name": "Does DrishtiX collect my data?", "acceptedAnswer": { "@type": "Answer", "text": "No. DrishtiX indexes photos on your own PC and does not upload them. It has no telemetry. Its network use is limited to downloading its AI models during setup or first use, and an update check that runs only when you choose to check for updates." } },
         { "@type": "Question", "name": "Where is TantraYantra based?", "acceptedAnswer": { "@type": "Answer", "text": "TantraYantra is based in India and welcomes enquiries from anywhere." } }
       ]
     }
@@ -328,7 +328,7 @@
           <li class="pillar reveal">
             <span class="pillar-n mono">03</span>
             <h3>Local-first software</h3>
-            <p>Where it makes sense, data stays on the user’s device. DrishtiX runs face recognition fully offline once it is set up.</p>
+            <p>Where it makes sense, data stays on the user’s device. DrishtiX runs face recognition on your computer, and once its face models are installed it works offline.</p>
           </li>
           <li class="pillar reveal">
             <span class="pillar-n mono">04</span>
@@ -539,6 +539,12 @@
                 <div><dt>Licence</dt><dd>MIT · open source</dd></div>
               </dl>
             </div>
+
+            <figure class="shots">
+              <img src="assets/drishtix_dashboard.webp" alt="DrishtiX dashboard showing library counts and recently added photos" width="1360" height="860" loading="lazy" decoding="async">
+              <img src="assets/drishtix_all-photos.webp" alt="DrishtiX All Photos grid of sample images" width="1360" height="860" loading="lazy" decoding="async">
+              <figcaption class="fine">Screenshots of DrishtiX 1.1.0 running on a synthetic sample library (generated test images, not personal photos).</figcaption>
+            </figure>
           </div>
 
           <details class="install">
@@ -600,7 +606,7 @@
         </details>
         <details class="faq-item">
           <summary>Does DrishtiX collect my data?<span class="plus" aria-hidden="true"></span></summary>
-          <div class="faq-body"><p>No. DrishtiX indexes photos on your own PC and does not upload them. It has no telemetry. Its only network use is downloading its AI models, during setup or first use.</p></div>
+          <div class="faq-body"><p>No. DrishtiX indexes photos on your own PC and does not upload them. It has no telemetry. Its network use is limited to downloading its AI models during setup or first use, and an update check that runs only when you choose to check for updates.</p></div>
         </details>
         <details class="faq-item">
           <summary>Do you use AI in your work?<span class="plus" aria-hidden="true"></span></summary>
